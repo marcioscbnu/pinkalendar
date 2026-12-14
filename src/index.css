@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Pano de fundo artístico em preto ônix com pinceladas de pink e roxo */
+.artistic-canvas {
+  background-color: #060408;
+  background-image:
+    radial-gradient(ellipse 65% 45% at 12% 18%, rgba(255, 20, 147, 0.24), transparent 65%),
+    radial-gradient(ellipse 55% 50% at 88% 22%, rgba(124, 31, 255, 0.28), transparent 65%),
+    radial-gradient(ellipse 70% 45% at 50% 92%, rgba(190, 24, 93, 0.22), transparent 70%),
+    conic-gradient(from 215deg at 30% 45%, rgba(255, 30, 138, 0.08), rgba(107, 33, 168, 0.12), rgba(6, 4, 8, 0.95));
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0a060e;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #ff1e8a, #7c1fff);
+  border-radius: 9999px;
+}
